@@ -228,7 +228,7 @@ Mitigation has large markets; adaptation and nature do not. Adaptation finance i
 ### Cited Findings
 
 **Adaptation (UNEP Adaptation Gap Report 2026 "Ready? Not.", 4 Nov 2026)**
-- International public adaptation finance to developing countries was $28.2–31.7 billion in 2024. The gap is about $305 billion a year by 2035 (central estimate; largely excludes the private sector's own needs). [SS] — [UNEP Adaptation Gap Report 2026](https://unep.org/en/publications/report/adaptation-gap-report-2026); [SEI](https://www.sei.org/publications/uneps-adaptation-gap-report-2026/)
+- International public adaptation finance to developing countries was $28.2–31.7 billion in 2024. The need is about $305 billion a year by 2035 (central estimate; largely excludes the private sector's own needs). [SS] — [UNEP Adaptation Gap Report 2026](https://unep.org/en/publications/report/adaptation-gap-report-2026); [SEI](https://www.sei.org/publications/uneps-adaptation-gap-report-2026/)
 - Tripling flows (COP30 goal) would reach $85–120 billion by 2035, covering only 20–29% of need. Tracked private adaptation flows are low. [SS] — [UNEP press release](https://www.unep.org/en/news-and-stories/press-release/world-heads-overshoot-15degc-adaptation-too-slow)
 - Loss and Damage fund: first round received $2.8 billion in requests against a $342 million envelope. [SS] — [same](https://www.unep.org/en/news-and-stories/press-release/world-heads-overshoot-15degc-adaptation-too-slow)
 
@@ -394,7 +394,7 @@ All rows below are my synthesis from the findings in Sections 1–7. Scale and s
 | Low back pain / chronic pain | 619m people (2020); top cause of disability | Not found | **Partly** (employers, insurers, consumers) | No effective drug; fragmented care | Digital physiotherapy, workplace programmes |
 | Dementia and elder care | 57m people (2019); $1.3tn | Half is unpaid family labour | **Partly** (families, insurers, states) | Low wages, worker shortage | Caregiver tools, monitoring, care-workforce productivity |
 | Women's health | ~1% of non-oncology R&D | Very low | **Partly** (consumer, employer) | Historic under-research, weak data | Diagnostics and conditions with large paying populations |
-| Extreme heat / adaptation | 540,800 heat deaths/yr (2016–23); $305bn/yr gap | $28–32bn public | **Only where a payer bears the loss** | Benefit is avoided loss | Heat warning, cooling, parametric insurance, risk analytics |
+| Extreme heat / adaptation | 540,800 heat deaths/yr (2016–23); $305bn/yr need | $28–32bn public | **Only where a payer bears the loss** | Benefit is avoided loss | Heat warning, cooling, parametric insurance, risk analytics |
 | Housing affordability | Up to 3.4bn inadequately housed; ratio 11.2 | Large but mis-aimed | **Yes in principle** | Land, regulation, construction productivity | Construction cost reduction, permitting software, financing |
 | Financial services for informal workers | 2.1bn informal; 1.3bn unbanked | Mobile money scaled | **Yes** | Credit and insurance risk data missing | Credit, insurance, savings on mobile rails |
 | Youth employment / entry-level pathways | 257m NEET; entry postings −29% | Fragmented | **Weak** (who pays for training?) | Employers under-invest in juniors | Employer-paid apprenticeship and skills verification |
